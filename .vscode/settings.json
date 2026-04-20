@@ -1,0 +1,5 @@
+{
+    "editor.hover.enabled": "on",
+    "editor.parameterHints.enabled": false,
+    "editor.guides.bracketPairs": true
+}
